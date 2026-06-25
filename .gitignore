@@ -1,0 +1,18 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Variables de entorno (si las agregas después)
+.env
+
+# Dependencias (si usas Composer o npm en el futuro)
+/vendor/
+/node_modules/

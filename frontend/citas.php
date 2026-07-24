@@ -28,6 +28,7 @@ $servicios = $conn->query("SELECT id, nombre FROM servicios ORDER BY nombre");
             <a href="galeria.html">Galería</a>
             <a href="contacto.html">Contacto</a>
             <a href="citas.php">Citas</a>
+            <a href="panel.php">Panel</a>
         </nav>
     </header>
 
